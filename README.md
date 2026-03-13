@@ -3,7 +3,8 @@
 A full-featured client management app built with **React 18**, **React Router v6**, **Axios**, and **localStorage** — demonstrating real-world React skills for professional portfolios.
 
 🐙 **GitHub:** [github.com/ichraf-jarroudi](https://github.com/ichraf-jarroudi)  
-🌐 **Portfolio:** [portfolio-react-ymfb.vercel.app](https://portfolio-react-ymfb.vercel.app)
+🌐 **Portfolio:** [portfolio-react-ymfb.vercel.app](https://portfolio-react-ymfb.vercel.app)  
+🚀 **Live Demo:** [client-dashboard-tawny-mu.vercel.app](https://client-dashboard-tawny-mu.vercel.app)
 
 ---
 
